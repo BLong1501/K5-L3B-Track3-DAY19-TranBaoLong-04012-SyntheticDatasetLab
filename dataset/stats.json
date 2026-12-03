@@ -1,0 +1,91 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "rollouts_per_task": 3,
+  "temperature": 0.7,
+  "total_rollouts": 45,
+  "kept_count": 37,
+  "rejected_count": 8,
+  "pass_rate": 0.8222,
+  "tasks_with_both_pass_and_fail": [
+    "T03",
+    "T10"
+  ],
+  "per_task": {
+    "T01": {
+      "difficulty": "easy",
+      "pass": 3,
+      "fail": 0
+    },
+    "T02": {
+      "difficulty": "easy",
+      "pass": 3,
+      "fail": 0
+    },
+    "T03": {
+      "difficulty": "easy",
+      "pass": 2,
+      "fail": 1
+    },
+    "T04": {
+      "difficulty": "easy",
+      "pass": 3,
+      "fail": 0
+    },
+    "T05": {
+      "difficulty": "easy",
+      "pass": 3,
+      "fail": 0
+    },
+    "T06": {
+      "difficulty": "medium",
+      "pass": 3,
+      "fail": 0
+    },
+    "T07": {
+      "difficulty": "medium",
+      "pass": 0,
+      "fail": 3
+    },
+    "T08": {
+      "difficulty": "medium",
+      "pass": 3,
+      "fail": 0
+    },
+    "T09": {
+      "difficulty": "medium",
+      "pass": 3,
+      "fail": 0
+    },
+    "T10": {
+      "difficulty": "medium",
+      "pass": 2,
+      "fail": 1
+    },
+    "T11": {
+      "difficulty": "hard",
+      "pass": 3,
+      "fail": 0
+    },
+    "T12": {
+      "difficulty": "hard",
+      "pass": 3,
+      "fail": 0
+    },
+    "T13": {
+      "difficulty": "hard",
+      "pass": 0,
+      "fail": 3
+    },
+    "T14": {
+      "difficulty": "hard",
+      "pass": 3,
+      "fail": 0
+    },
+    "T15": {
+      "difficulty": "hard",
+      "pass": 3,
+      "fail": 0
+    }
+  }
+}
